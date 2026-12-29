@@ -125,7 +125,7 @@ To try another business, change the stories, how often each job arrives, and the
 
 These come from the simulation. `bun run compare` prints the numbers in about five seconds.
 
-- With just under two hours of a person's time a week, the best limits lost $163 to mistakes and the best rules about which jobs must ask lost $188. Each was chosen on 200 weeks and measured on 200 others.
+- We compared limits on amounts with rules that name jobs, such as “always ask about refunds”. When a person spent just under two hours a week answering, the best limits lost $163 a week to mistakes and the best job rules lost $188. Each was chosen on 200 weeks and measured on 200 others.
 - When refunds went wrong half the time and other jobs rarely did, a rule that named refunds did better than any limit, from an hour a week upwards.
 - Asking about everything cut mistakes to $33 a week. The shop still kept less than it did with moderate limits, because some answers came too late.
 - When rules became looser, the record had no outcome for one changed decision in five. Those plans had been refused or had expired, so they never happened.
@@ -136,6 +136,6 @@ The [write-up](https://idylliclabs.com/projects/busibody-sim#write-up) explains 
 
 Busibody Sim uses ideas from Busibody, our platform for running a company with an AI agent. It is a separate program and doesn't connect to it. In Anthropic's Project Vend a model ran a real shop, described in [two](https://www.anthropic.com/research/project-vend-1) [reports](https://www.anthropic.com/research/project-vend-2). [Stripe's cards for agents](https://docs.stripe.com/issuing/agents) enforce spending limits where the money moves. The record is a form of [event sourcing](https://martinfowler.com/eaaDev/EventSourcing.html).
 
-## Licence
+## License
 
 [MIT](LICENSE). Made by William Chen at Idyllic Labs.
