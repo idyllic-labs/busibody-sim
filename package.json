@@ -1,0 +1,19 @@
+{
+  "name": "busibody-sim",
+  "version": "0.1.0",
+  "description": "Runs a small business with simulated agents, so you can change what they are allowed to do and compare the results.",
+  "homepage": "https://idylliclabs.com/projects/busibody-sim",
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "git+https://github.com/idyllic-labs/busibody-sim.git" },
+  "engines": { "bun": ">=1.3" },
+  "exports": "./src/index.ts",
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": {
+    "play": "bun src/play.ts",
+    "compare": "bun examples/two-ways.ts",
+    "test": "bun test",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": { "@types/bun": "^1.3.0", "typescript": "^5.9.0" }
+}

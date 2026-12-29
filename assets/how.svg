@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 548" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" role="img"><title>How a plan moves through the rules</title><desc>Three plans meet the rules. Two spend less than the $150 limit and go ahead. Buying paper for $399 is over it and waits for an answer. Every step is added to the record, and replay reads the record again with other rules.</desc>
+<rect width="880" height="548" rx="18" fill="#0f1012"/>
+<text x="36" y="50" fill="#b4b8c1" xml:space="preserve" >Plans from the agents</text>
+<text x="372" y="50" fill="#b4b8c1" xml:space="preserve" >The rules</text>
+<text x="566" y="50" fill="#b4b8c1" xml:space="preserve" >What happens</text>
+<rect x="24" y="74" width="300" height="62" rx="14" fill="#17181c"/>
+<text x="40" y="100" fill="#f1efe8" xml:space="preserve" font-size="18">Pay the courier $25</text>
+<rect x="40" y="114" width="30" height="9" rx="4.5" fill="#8a8f98"/>
+<path d="M334 105H548" fill="none" stroke="#8a8f98" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M540 98l8 7l-8 7" fill="none" stroke="#8a8f98" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="150" width="300" height="62" rx="14" fill="#17181c"/>
+<text x="40" y="176" fill="#f1efe8" xml:space="preserve" font-size="18">Pay the directory $140</text>
+<rect x="40" y="190" width="106" height="9" rx="4.5" fill="#8a8f98"/>
+<path d="M334 181H548" fill="none" stroke="#8a8f98" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M540 174l8 7l-8 7" fill="none" stroke="#8a8f98" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="226" width="300" height="62" rx="14" fill="#17181c"/>
+<text x="40" y="252" fill="#f1efe8" xml:space="preserve" font-size="18">Buy paper now for $399</text>
+<rect x="40" y="266" width="275" height="9" rx="4.5" fill="#8fb8ff"/>
+<path d="M334 257H548" fill="none" stroke="#8fb8ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M540 250l8 7l-8 7" fill="none" stroke="#8fb8ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M152 108v21" stroke="#f1efe8" stroke-width="3" stroke-linecap="round"/>
+<path d="M152 184v21" stroke="#f1efe8" stroke-width="3" stroke-linecap="round"/>
+<path d="M152 260v21" stroke="#f1efe8" stroke-width="3" stroke-linecap="round"/>
+<rect x="366" y="74" width="138" height="214" rx="14" fill="#262a35"/>
+<text x="386" y="112" fill="#f1efe8" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">decide</text>
+<text x="386" y="150" fill="#b4b8c1" xml:space="preserve" font-size="17">$150 each</text>
+<text x="386" y="176" fill="#b4b8c1" xml:space="preserve" font-size="17">$300 a day</text>
+<text x="386" y="202" fill="#b4b8c1" xml:space="preserve" font-size="17">14 hours</text>
+<text x="386" y="228" fill="#b4b8c1" xml:space="preserve" font-size="17">1 person</text>
+<rect x="556" y="74" width="300" height="138" rx="14" fill="#17181c"/>
+<text x="576" y="118" fill="#f1efe8" xml:space="preserve" >It goes ahead</text>
+<text x="576" y="146" fill="#b4b8c1" xml:space="preserve" font-size="17">Nobody is asked. A mistake</text>
+<text x="576" y="169" fill="#b4b8c1" xml:space="preserve" font-size="17">comes to light later.</text>
+<rect x="556" y="226" width="300" height="62" rx="14" fill="#8fb8ff"/>
+<text x="576" y="264" fill="#121317" xml:space="preserve" >It waits for your answer</text>
+<path d="M706 296V330" fill="none" stroke="#8a8f98" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M699 322l7 8l7 -8" fill="none" stroke="#8a8f98" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M174 296V330" fill="none" stroke="#8a8f98" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167 322l7 8l7 -8" fill="none" stroke="#8a8f98" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M435 296V330" fill="none" stroke="#8a8f98" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M428 322l7 8l7 -8" fill="none" stroke="#8a8f98" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="340" width="832" height="104" rx="14" fill="#17181c"/>
+<text x="44" y="376" fill="#f1efe8" xml:space="preserve" >The record</text>
+<text x="156" y="376" fill="#b4b8c1" xml:space="preserve" font-size="17">Every plan, reason, answer and result is added at the end.</text>
+<rect x="44" y="404" width="9" height="20" rx="3" fill="#4a4d57"/>
+<rect x="59.3" y="396" width="9" height="28" rx="3" fill="#f1efe8"/>
+<rect x="74.6" y="404" width="9" height="20" rx="3" fill="#8fb8ff"/>
+<rect x="89.9" y="404" width="9" height="20" rx="3" fill="#8fb8ff"/>
+<rect x="105.2" y="404" width="9" height="20" rx="3" fill="#4a4d57"/>
+<rect x="120.5" y="396" width="9" height="28" rx="3" fill="#f1efe8"/>
+<rect x="135.8" y="404" width="9" height="20" rx="3" fill="#4a4d57"/>
+<rect x="151.10000000000002" y="396" width="9" height="28" rx="3" fill="#f1efe8"/>
+<rect x="166.4" y="404" width="9" height="20" rx="3" fill="#4a4d57"/>
+<rect x="181.70000000000002" y="396" width="9" height="28" rx="3" fill="#f1efe8"/>
+<rect x="197" y="404" width="9" height="20" rx="3" fill="#4a4d57"/>
+<rect x="212.3" y="396" width="9" height="28" rx="3" fill="#f1efe8"/>
+<rect x="227.60000000000002" y="404" width="9" height="20" rx="3" fill="#4a4d57"/>
+<rect x="242.9" y="396" width="9" height="28" rx="3" fill="#f1efe8"/>
+<rect x="258.20000000000005" y="404" width="9" height="20" rx="3" fill="#4a4d57"/>
+<rect x="273.5" y="404" width="9" height="20" rx="3" fill="#ffaab3"/>
+<rect x="288.8" y="396" width="9" height="28" rx="3" fill="#f1efe8"/>
+<rect x="304.1" y="404" width="9" height="20" rx="3" fill="#4a4d57"/>
+<rect x="319.40000000000003" y="404" width="9" height="20" rx="3" fill="#4a4d57"/>
+<rect x="334.7" y="404" width="9" height="20" rx="3" fill="#ffaab3"/>
+<rect x="350" y="404" width="9" height="20" rx="3" fill="#ffaab3"/>
+<rect x="365.3" y="396" width="9" height="28" rx="3" fill="#f1efe8"/>
+<rect x="380.6" y="404" width="9" height="20" rx="3" fill="#4a4d57"/>
+<rect x="395.90000000000003" y="404" width="9" height="20" rx="3" fill="#ffaab3"/>
+<rect x="411.20000000000005" y="396" width="9" height="28" rx="3" fill="#f1efe8"/>
+<rect x="426.5" y="404" width="9" height="20" rx="3" fill="#4a4d57"/>
+<rect x="441.8" y="404" width="9" height="20" rx="3" fill="#4a4d57"/>
+<rect x="457.1" y="404" width="9" height="20" rx="3" fill="#ffaab3"/>
+<rect x="472.40000000000003" y="396" width="9" height="28" rx="3" fill="#f1efe8"/>
+<rect x="487.70000000000005" y="404" width="9" height="20" rx="3" fill="#4a4d57"/>
+<rect x="503" y="396" width="9" height="28" rx="3" fill="#f1efe8"/>
+<rect x="518.3" y="404" width="9" height="20" rx="3" fill="#4a4d57"/>
+<rect x="533.6" y="404" width="9" height="20" rx="3" fill="#4a4d57"/>
+<rect x="548.9000000000001" y="396" width="9" height="28" rx="3" fill="#f1efe8"/>
+<rect x="564.2" y="404" width="9" height="20" rx="3" fill="#4a4d57"/>
+<rect x="579.5" y="404" width="9" height="20" rx="3" fill="#4a4d57"/>
+<rect x="594.8000000000001" y="396" width="9" height="28" rx="3" fill="#f1efe8"/>
+<rect x="610.1" y="404" width="9" height="20" rx="3" fill="#4a4d57"/>
+<rect x="625.4" y="404" width="9" height="20" rx="3" fill="#4a4d57"/>
+<rect x="640.7" y="396" width="9" height="28" rx="3" fill="#f1efe8"/>
+<rect x="656" y="404" width="9" height="20" rx="3" fill="#4a4d57"/>
+<rect x="671.3000000000001" y="404" width="9" height="20" rx="3" fill="#4a4d57"/>
+<rect x="686.6" y="404" width="9" height="20" rx="3" fill="#4a4d57"/>
+<rect x="701.9" y="396" width="9" height="28" rx="3" fill="#f1efe8"/>
+<rect x="717.2" y="404" width="9" height="20" rx="3" fill="#4a4d57"/>
+<rect x="732.5" y="404" width="9" height="20" rx="3" fill="#4a4d57"/>
+<rect x="747.8000000000001" y="404" width="9" height="20" rx="3" fill="#ffaab3"/>
+<rect x="763.1" y="396" width="9" height="28" rx="3" fill="#f1efe8"/>
+<rect x="778.4000000000001" y="404" width="9" height="20" rx="3" fill="#8fb8ff"/>
+<rect x="793.7" y="396" width="9" height="28" rx="3" fill="#f1efe8"/>
+<rect x="809" y="404" width="9" height="20" rx="3" fill="#4a4d57"/>
+<rect x="824.3000000000001" y="404" width="9" height="20" rx="3" fill="#8fb8ff"/>
+<path d="M435 454V486" fill="none" stroke="#8a8f98" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M428 478l7 8l7 -8" fill="none" stroke="#8a8f98" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="520" fill="#f1efe8" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">replay</text>
+<text x="306" y="520" fill="#b4b8c1" xml:space="preserve" >reads it again with other rules.</text>
+</svg>
